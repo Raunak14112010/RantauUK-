@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rantau UK – Far from home, close at heart</title>
+<meta name="description" content="Rantau UK is a volunteer-run network connecting Malaysians across Britain. Discover our story, our committee and Festival Rantau 2027. Demo content — fictional organisation.">
+<meta name="theme-color" content="#0B1033">
+<meta name="claude:search" content="Landing page for Rantau UK, a fictional Malaysian diaspora network in the UK, built for the WEB ’26 virtual hackathon. A 3D night sky of songket-patterned wau kites drifts past as you scroll through about, history, vision, committee and Festival Rantau 2027 sections. Also known as a 3D scroll website or Malaysian community festival site.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{--bg1:#0B1033;--bg2:#241257;--fg:#F5F6FA;--mut:#B9BED6;--y:#F5C400;--r:#E8465D;--pan:rgba(16,20,60,.62);--ln:rgba(245,246,250,.18);--ink:#0B1033;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg1:#F5F6FA;--bg2:#DDE2F4;--fg:#0B1033;--mut:#3B4264;--y:#8A6A00;--r:#B4182D;--pan:rgba(255,255,255,.7);--ln:rgba(11,16,51,.18);--ink:#F5F6FA;color-scheme:light}}
+:root[data-theme="dark"]{--bg1:#0B1033;--bg2:#241257;--fg:#F5F6FA;--mut:#B9BED6;--y:#F5C400;--r:#E8465D;--pan:rgba(16,20,60,.62);--ln:rgba(245,246,250,.18);--ink:#0B1033}
+:root[data-theme="light"]{--bg1:#F5F6FA;--bg2:#DDE2F4;--fg:#0B1033;--mut:#3B4264;--y:#8A6A00;--r:#B4182D;--pan:rgba(255,255,255,.7);--ln:rgba(11,16,51,.18);--ink:#F5F6FA}
+html{scroll-behavior:smooth;scroll-padding-top:calc(5rem + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg1) linear-gradient(180deg,var(--bg1),var(--bg2)) fixed;color:var(--fg);font-family:'Bricolage Grotesque',system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.55}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:0}
+main,footer{position:relative;z-index:1}
+#lq{position:fixed;inset:0;width:100%;height:100%;z-index:8;pointer-events:none;mix-blend-mode:difference;filter:url(#goo)}
+.hint{font-size:.85rem;color:var(--mut);margin-top:1.2rem}
+@media(prefers-reduced-motion:reduce){#lq{display:none}}
+a{color:inherit}
+header{position:fixed;top:0;left:0;right:0;z-index:9;padding:calc(.5rem + env(safe-area-inset-top,0px)) 4vw 0}
+.demo{display:block;width:max-content;max-width:100%;margin:0 auto .4rem;background:var(--y);color:var(--ink);font-size:.72rem;font-weight:700;padding:.15rem .8rem;border-radius:99px}
+nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;max-width:64rem;margin:0 auto;padding:.5rem .6rem .5rem 1rem;border-radius:99px;background:var(--pan);border:1px solid var(--ln);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.lg{display:flex;align-items:center;gap:.55rem;font-weight:800;text-decoration:none}
+.wm{font-size:1.2rem;letter-spacing:-.025em;line-height:1}.wm b{margin-left:.35rem;color:var(--y);font-size:.72rem;letter-spacing:.14em;border:1.5px solid var(--y);padding:.12rem .35rem;border-radius:.35rem;vertical-align:middle}
+nav ul{display:flex;gap:1.2rem;list-style:none;margin:0;padding:0;font-size:.9rem}nav ul a{text-decoration:none;color:var(--mut)}nav ul a:hover{color:var(--fg)}
+@media(max-width:760px){nav ul{display:none}}
+.btn{font:inherit;font-weight:700;font-size:.95rem;border:2px solid var(--y);background:var(--y);color:var(--ink);padding:.65rem 1.2rem;border-radius:99px;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.o{background:transparent;color:var(--fg)}
+.btn:hover{transform:translateY(-2px)}.btn{transition:transform .2s}
+:focus-visible{outline:3px solid var(--r);outline-offset:3px}
+section{max-width:68rem;margin:0 auto;padding:14vh 6vw 6vh}
+#top{min-height:100vh;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:12vh}
+@media(min-width:900px){#top{justify-content:center;padding-bottom:0}#top>*{max-width:34rem}}
+h1{font-size:clamp(3rem,9vw,6.8rem);line-height:.92;margin:.4rem 0 1rem;font-weight:800;letter-spacing:-.035em}
+h1 em{font-style:normal;color:var(--y)}
+h2{font-size:clamp(2rem,5.5vw,3.8rem);line-height:1;margin:0 0 1rem;font-weight:800;letter-spacing:-.03em}
+h3{margin:0 0 .3rem;font-size:1.15rem}
+.k{color:var(--y);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem}
+.lead{font-size:1.15rem;color:var(--mut);max-width:40rem}
+.row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.band{height:12px;margin:1.2rem 0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='12'%3E%3Cpath d='M12 0L24 6L12 12L0 6Z' fill='none' stroke='%23F5C400' stroke-width='1.5'/%3E%3C/svg%3E") repeat-x;opacity:.9}
+.pan,.card{background:var(--pan);border:1px solid var(--ln);border-radius:1.2rem;padding:1.3rem;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));margin-top:1.4rem}
+.st b{display:block;font-size:2.4rem;line-height:1;color:var(--y);letter-spacing:-.03em}.st span{color:var(--mut);font-size:.9rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem;padding:0;list-style:none}.chips li{border:1px solid var(--ln);border-radius:99px;padding:.3rem .8rem;font-size:.88rem;background:var(--pan)}
+.tl{list-style:none;margin:2rem 0 0;padding:0 0 0 1.2rem;border-left:2px solid var(--y)}
+.tl li{position:relative;margin-bottom:1rem}.tl li::before{content:"";position:absolute;left:calc(-1.2rem - 7px);top:1.7rem;width:12px;height:12px;background:var(--y);transform:rotate(45deg)}
+.tl time{color:var(--y);font-weight:800;font-size:1.8rem;letter-spacing:-.02em}.tl p,.card p{margin:.2rem 0 0;color:var(--mut)}
+.vm{font-size:clamp(1.4rem,3vw,2.1rem);line-height:1.2;font-weight:700;letter-spacing:-.02em;margin:.4rem 0 1.2rem}
+.av{width:3.6rem;height:3.6rem;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:1.2rem;color:#0B1033;margin-bottom:.7rem}
+.q{font-style:italic;color:var(--fg)!important;margin-top:.6rem!important}.meta{font-size:.85rem;color:var(--y)}
+.prog{list-style:none;padding:0;margin:.6rem 0 0}.prog li{display:flex;gap:.8rem;padding:.4rem 0;border-top:1px solid var(--ln)}.prog b{min-width:3.2rem;color:var(--y)}
+.price{font-size:1.9rem;font-weight:800;color:var(--y)}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+dialog{border:1px solid var(--ln);border-radius:1.2rem;background:var(--bg1);color:var(--fg);padding:1.6rem;width:min(26rem,92vw)}
+dialog::backdrop{background:rgba(5,8,30,.7)}
+label{display:block;margin:.8rem 0;font-weight:700;font-size:.9rem}input{display:block;width:100%;margin-top:.3rem;padding:.7rem;border-radius:.6rem;border:1px solid var(--ln);background:var(--pan);color:var(--fg);font:inherit}
+footer{max-width:68rem;margin:0 auto;padding:3rem 6vw calc(3rem + env(safe-area-inset-bottom,0px));color:var(--mut);font-size:.92rem}
+footer .grid{margin-bottom:1.5rem}
+</style></head><body>
+<canvas id="gl" aria-hidden="true"></canvas><canvas id="lq" aria-hidden="true"></canvas><svg width="0" height="0" aria-hidden="true" style="position:absolute"><filter id="goo"><feGaussianBlur stdDeviation="9"/><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 28 -12"/></filter></svg>
+<header><span class="demo">Demo content — fictional organisation</span>
+<nav aria-label="Main"><a class="lg" href="#top" aria-label="Rantau UK home"><svg width="34" height="40" viewBox="0 0 36 42" aria-hidden="true"><defs><linearGradient id="lgA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E8465D"/><stop offset="1" stop-color="#B4182D"/></linearGradient><linearGradient id="lgB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFD84A"/><stop offset="1" stop-color="#F5A800"/></linearGradient></defs><path d="M18 1L34 16L18 31V1Z" fill="url(#lgB)"/><path d="M18 1L2 16L18 31V1Z" fill="url(#lgA)"/><path d="M18 8L27 16L18 24L9 16Z" fill="#0B1033"/><path d="M18 12L22.5 16L18 20L13.5 16Z" fill="#F5F6FA"/><path d="M18 31C9 34 27 36 18 41" fill="none" stroke="#F5C400" stroke-width="2.4" stroke-linecap="round"/></svg><span class="wm">Rantau<b>UK</b></span></a>
+<ul><li><a href="#about">About</a></li><li><a href="#history">History</a></li><li><a href="#vision">Vision</a></li><li><a href="#committee">Committee</a></li><li><a href="#festival">Festival</a></li></ul>
+<a class="btn" href="#join">Join</a></nav></header>
+<main>
+<section id="top"><p class="k">Malaysian Diaspora Network UK</p><h1>Far from home, <em>close at heart.</em></h1>
+<p class="lead">A volunteer-run network connecting Malaysians living in Britain: students, families, professionals and the 42 community associations they belong to.</p>
+<div class="row"><a class="btn" href="#festival">Get Festival Rantau tickets</a><a class="btn o" href="#join">Join Rantau UK — it’s free</a></div><p class="hint">Try it: click a kite to fling it, double-click or press and hold to shatter it.</p></section>
+
+<section id="about" class="rv"><p class="k">About</p><h2>What is Rantau UK?</h2><div class="band"></div>
+<p class="lead">To ‘merantau’ is to leave home to find your way in the world. ‘Anak rantau’ are the people who do it — and in the UK, there are tens of thousands of us.</p>
+<p class="lead">We started as six students sharing news by email. Today we link campus societies and regional associations from Aberdeen to Plymouth, run a welfare helpline, match new arrivals with buddies, and throw the biggest Malaysian festival in Europe every summer. Everything we do is run by volunteers, and everyone with a connection to Malaysia is welcome.</p>
+<div class="grid" id="facts"></div><ul class="chips" id="chap" aria-label="Regional chapters"></ul></section>
+
+<section id="history"><p class="k rv">History</p><h2 class="rv">28 years, one kite string.</h2><p class="lead rv">From a mailing list to a nationwide network, in 28 years.</p><ol class="tl" id="tl"></ol></section>
+
+<section id="vision" class="rv"><p class="k">Vision &amp; mission</p><h2>Where we’re heading</h2><div class="band"></div>
+<p class="vm">“A Britain where every Malaysian feels at home, and every home has a little Malaysia in it.”</p>
+<p class="lead">To connect, support and celebrate Malaysians across the UK, so no one has to find their way alone.</p>
+<div class="grid" id="com"></div><h3 style="margin-top:2rem">Our values</h3><div class="grid" id="val"></div></section>
+
+<section id="committee"><p class="k rv">Committee 2025–2027</p><h2 class="rv">The people behind it</h2><p class="lead rv">Elected by member associations at the 2025 AGM. Every role is unpaid.</p><div class="grid" id="mem"></div></section>
+
+<section id="festival"><p class="k rv">Flagship event · 27th edition</p><h1 class="rv" style="font-size:clamp(2.6rem,8vw,5.6rem)">Festival <em>Rantau</em> 2027</h1>
+<p class="vm rv">A taste of all 13 states, in one London field.</p>
+<div class="pan rv"><p class="k">Sat 12 – Sun 13 June 2027 · 11:00–21:00 both days</p><p class="lead" style="margin:.3rem 0">Riverside Fields, London (fictional venue)</p><p class="lead">Festival Rantau is the biggest Malaysian festival in Europe. For two days a London field turns into a kampung: a street of food stalls from every state, performers flown in from home, a kids’ zone, careers talks and a pasar malam that runs until the lights go down. Everyone is welcome, Malaysian or not.</p>
+<div class="row"><button class="btn" data-m="Get early-bird tickets">Get early-bird tickets</button><button class="btn o" data-m="Volunteer at the festival" id="volunteer">Volunteer at the festival</button><button class="btn o" data-m="Apply for a stall" id="stalls">Apply for a stall</button></div></div>
+<div class="grid rv" id="last"></div><h3 style="margin-top:2rem">Highlights</h3><div class="grid rv" id="hl"></div>
+<h3 style="margin-top:2rem">Programme</h3><div class="grid rv" id="prog"></div>
+<h3 style="margin-top:2rem" id="tickets">Tickets</h3><div class="grid rv" id="tix"></div></section>
+
+<section id="join" class="rv"><p class="k">Get involved</p><h2>Come and be part of it</h2><div class="grid" id="inv"></div></section>
+</main>
+<footer><div class="band"></div><div class="grid"><div><h3>Contact</h3>hello@rantau-uk.example<br>festival@rantau-uk.example<br>Helpline +44 20 0000 0000 (sample number)<br>[Sample] 12 Example Street, London WC1A 0AA</div>
+<div><h3>Social</h3><a href="#">Instagram @rantau_uk_demo</a><br><a href="#">TikTok @rantau_uk_demo</a><br><a href="#">Facebook Rantau UK (demo)</a><br><a href="#">LinkedIn rantau-uk-demo</a></div></div>
+<p>© 2027 Rantau UK — a fictional organisation created for the WEB ’26 hackathon. Demo content only.</p></footer>
+<dialog id="dlg" aria-labelledby="dt"><form id="fm"><h2 id="dt" style="font-size:1.6rem"></h2><p style="color:var(--mut)">Demo form — nothing is sent or stored.</p><label>Name<input required autocomplete="off"></label><label>Email<input type="email" required autocomplete="off"></label><div class="row"><button class="btn">Submit</button><button type="button" class="btn o" id="cx">Close</button></div></form><div id="ok" role="status" hidden><h2 style="font-size:1.6rem">Terima kasih!</h2><p>Demo only — your details were not stored.</p><button class="btn" id="cx2">Close</button></div></dialog>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const $=s=>document.querySelector(s),T=(id,a,f)=>$('#'+id).innerHTML=a.map(f).join('');
+const cd=(h,b)=>`<div class="card rv"><h3>${h}</h3><p>${b}</p></div>`;
+T('facts',[['1998','founded in London'],['42','affiliated associations'],['7','regional chapters'],['5,800+','registered members'],['100%','volunteer-run']],a=>`<div class="card st"><b>${a[0]}</b><span>${a[1]}</span></div>`);
+T('chap',['London & South East','Midlands','North West','Yorkshire & North East','Scotland','Wales','South West'],a=>`<li>${a}</li>`);
+T('tl',[[1998,'A kitchen table in Bloomsbury','Six Malaysian postgraduate students start a mailing list to share news about Hari Raya prayers, cheap flights home and spare rooms. One of them suggests the name ‘Rantau’.'],[2001,'The first Festival Rantau','300 people squeeze into a borrowed church hall in north London for nasi lemak, a karaoke machine and a homemade wau display.'],[2006,'From London to the whole UK','Associations in Manchester, Birmingham and Glasgow join. Rantau becomes a network of associations rather than a single club.'],[2012,'The welfare desk opens','After helping a student through a family emergency, volunteers set up a helpline and a small hardship fund. Both are still running today.'],[2017,'Arrival Buddy scheme','Every new Malaysian student who signs up is paired with someone who has already been through their first British winter.'],[2020,'Rantau@Home','With the festival cancelled by the pandemic, the team moves everything online. 9,000 people watch the virtual Malam Rantau from their living rooms.'],[2023,'25 years and a bigger field','For its 25th anniversary Festival Rantau moves outdoors to Riverside Fields and welcomes 6,000 visitors.'],[2026,'42 associations and counting','Rantau UK now links 42 associations in 7 regional chapters, and is building a new website to welcome the next generation of anak rantau.']],a=>`<li class="pan rv"><time>${a[0]}</time><h3>${a[1]}</h3><p>${a[2]}</p></li>`);
+T('com',[['Connect','Link every campus society and regional association into one network.'],['Support','Make sure no Malaysian in the UK faces a crisis alone.'],['Celebrate','Keep every festival, language and tradition of Malaysia alive here.'],['Give back','Help members build careers and contribute in the UK and back home.']],a=>cd(...a));
+T('val',[['Muhibbah','Goodwill across every race, faith and state.'],['Gotong-royong','We get things done together, as volunteers.'],['Hormat','Respect for each other and for our host country.']],a=>cd(...a));
+const cl=['#F5C400','#E8465D','#8FB8FF','#FFD98A','#FF9DAA','#9BE3C8','#F5F6FA','#FFB36B'];
+T('mem',[['Haris Iskandar','President','Kuala Lumpur','London','Civil engineer, in the UK since 2009. Joined as an Arrival Buddy and never left.','Every one of us was new here once.'],['Tan Mei Ling','Vice President','Ipoh','Birmingham','Pharmacist and mother of two. Built the Midlands family programme from scratch.','Our kids should grow up knowing where their kuih comes from.'],['Kavitha Ramasamy','Secretary-General','Klang','Manchester','Solicitor who keeps 42 associations talking to each other.','A network is only as strong as its group chat.'],['Adam Zulkifli','Treasurer','Kota Bharu','Glasgow','Accountant and the man behind Scotland’s community iftars.','Every pound we raise goes back to the community.'],['Siti Hajar Kamal','Students & Youth Director','Johor Bahru','Leeds','PhD researcher who now runs the Arrival Buddy scheme she once signed up to.','Your first winter is easier with a friend.'],['Daniel Wong Jun Hao','Welfare Director','Penang','Cardiff','NHS nurse who organises the volunteer helpline rota.','Nobody should have to call home at 3am because they had no one here.'],['Arvin Raj Selvam','Festival Director','Melaka','London','Event producer who has run Festival Rantau since 2021.','If you can smell the satay from the station, we’ve done our job.'],['Jessica Anak Linggi','Partnerships & Comms Director','Kuching','Bristol','Marketing manager from Sarawak who makes sure East Malaysia is always on the stage.','Malaysia doesn’t stop at the South China Sea.']],(a,i)=>`<article class="card rv"><div class="av" style="background:${cl[i]}" aria-hidden="true">${a[0].split(' ').map(w=>w[0]).slice(0,2).join('')}</div><h3>${a[0]}</h3><div class="meta">${a[1]}</div><p>${a[2]} → ${a[3]}</p><p>${a[4]}</p><p class="q">“${a[5]}”</p></article>`);
+T('last',[['7,400','visitors in 2026'],['58','food & craft stalls'],['31','performances'],['120','volunteers']],a=>`<div class="card st"><b>${a[0]}</b><span>${a[1]}</span></div>`);
+T('hl',[['Jalan Makan','60 stalls planned for 2027: nasi kandar, laksa Sarawak, satay Kajang, cendol and more.'],['Pentas Utama — Main Stage','Dikir barat, sape music, Chinese orchestra, bharatanatyam and Malaysian bands.'],['Kampung Kids','Wau-making, congkak and batik painting for under-12s.'],['Rantau Talks','Careers, homecoming and founder stories in the talks tent.'],['Pasar Malam','From 18:00 the stalls light up for a night market under string lights.']],a=>cd(...a));
+T('prog',[['Saturday 12 June',[['11:00','Gates open and Jalan Makan starts serving'],['12:00','Opening ceremony with kompang and silat'],['14:00','Rantau Talks: building a career between two countries'],['16:00','Sape and dance from Sarawak and Sabah'],['18:00','Pasar Malam opens'],['20:00','Headline concert']]],['Sunday 13 June',[['11:00','Gates open — family morning'],['12:30','Kampung Kids wau competition'],['14:00','Masak-masak: live cooking battle between chapters'],['16:00','Chinese orchestra and bharatanatyam'],['19:30','Closing lantern walk']]]],a=>`<div class="card"><h3>${a[0]}</h3><ul class="prog">${a[1].map(x=>`<li><b>${x[0]}</b><span>${x[1]}</span></li>`).join('')}</ul></div>`);
+T('tix',[['Early bird (until 31 Mar 2027)','£8'],['Standard day pass','£12'],['Family pass (2 adults + 3 kids)','£30'],['Under 12s','Free']],a=>`<div class="card"><div class="price">${a[1]}</div><p>${a[0]}</p></div>`);
+T('inv',[['Become a member','Free. Event updates and access to the welfare helpline.'],['Volunteer','Help at the festival, mentor a student or join the helpline rota.'],['Affiliate your association','Campus or regional group? Join the network.'],['Partner with us','Sponsor the festival or a community programme.']],a=>`<div class="card rv"><h3>${a[0]}</h3><p>${a[1]}</p><div class="row"><button class="btn o" data-m="${a[0]}">${a[0]}</button></div></div>`);
+/* mock forms */
+const dlg=$('#dlg'),fm=$('#fm'),ok=$('#ok');
+document.addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(b){$('#dt').textContent=b.dataset.m;fm.hidden=false;ok.hidden=true;fm.reset();dlg.showModal();}});
+fm.onsubmit=e=>{e.preventDefault();fm.hidden=true;ok.hidden=false;fm.reset();};
+['#cx','#cx2'].forEach(s=>$(s).onclick=()=>dlg.close());
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(n=>io.observe(n));
+/* 3D night sky of songket wau */
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const R=new THREE.WebGLRenderer({canvas:$('#gl'),antialias:true,alpha:true});R.setPixelRatio(Math.min(devicePixelRatio,innerWidth<800?2:3));R.outputEncoding=THREE.sRGBEncoding;
+const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(35,1,.1,80);S.fog=new THREE.Fog(0x0B1033,10,46);
+const theme=()=>S.fog.color.set(getComputedStyle(document.documentElement).getPropertyValue('--bg1').trim()||'#0B1033');theme();matchMedia('(prefers-color-scheme:light)').addEventListener('change',()=>setTimeout(theme,50));
+const KC=[['#B4182D','#F5C400'],['#F5C400','#B4182D'],['#2447c7','#F5F6FA'],['#F5F6FA','#B4182D'],['#0e8a70','#F5C400']];
+const kt=KC.map(([a,b])=>{const c=document.createElement('canvas');c.width=c.height=2048;const g=c.getContext('2d');g.scale(16,16);g.fillStyle=a;g.fillRect(0,0,128,128);g.strokeStyle=b;g.lineWidth=4;[60,50,40,30,20,10].forEach((r,i)=>{g.beginPath();g.moveTo(64,64-r);g.lineTo(64+r,64);g.lineTo(64,64+r);g.lineTo(64-r,64);g.closePath();if(i%2){g.fillStyle=b;g.fill();}else g.stroke();});g.lineWidth=2;g.beginPath();g.moveTo(64,0);g.lineTo(64,128);g.moveTo(0,64);g.lineTo(128,64);g.stroke();const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;t.anisotropy=R.capabilities.getMaxAnisotropy();return new THREE.MeshBasicMaterial({map:t,side:THREE.DoubleSide});});
+const sh=new THREE.Shape();sh.moveTo(0,1.3);sh.lineTo(.9,.1);sh.lineTo(0,-1.1);sh.lineTo(-.9,.1);
+const kg=new THREE.ShapeGeometry(sh),uv=kg.attributes.uv,ps_=kg.attributes.position;for(let i=0;i<uv.count;i++)uv.setXY(i,(ps_.getX(i)+.9)/1.8,(ps_.getY(i)+1.1)/2.4);
+const tg=new THREE.PlaneGeometry(.26,.26),tm=[0xB4182D,0xF5C400].map(c=>new THREE.MeshBasicMaterial({color:c,side:THREE.DoubleSide}));
+const kites=[];
+function kite(i,s,x,y,z){const g=new THREE.Group();g.add(new THREE.Mesh(kg,kt[i%5]));const tl=new THREE.Group();tl.position.y=-1.1;g.add(tl);for(let j=0;j<9;j++){const m=new THREE.Mesh(tg,tm[j%2]);m.position.y=-.4-j*.42;m.rotation.z=.785;m.scale.setScalar(1-j*.07);tl.add(m);}g.scale.setScalar(s);g.position.set(x,y,z);g.userData={tl,ph:Math.random()*6,y:y,x:x};S.add(g);kites.push(g);return g;}
+const hero=kite(0,1.15,0,0,0);
+for(let i=0;i<16;i++)kite(i+1,.7+Math.random()*.5,(i%2?1:-1)*(2+Math.random()*3.2),Math.random()*5-2.5,-7-i*4.6);
+const N=550,pa=new Float32Array(N*3);for(let i=0;i<N;i++){pa[i*3]=(Math.random()-.5)*26;pa[i*3+1]=(Math.random()-.5)*14;pa[i*3+2]=8-Math.random()*92;}
+const pg=new THREE.BufferGeometry();pg.setAttribute('position',new THREE.BufferAttribute(pa,3));
+S.add(new THREE.Points(pg,new THREE.PointsMaterial({color:0xF5C400,size:.11,transparent:true,opacity:.75,depthWrite:false})));
+const M={x:0,y:0};let p=0,sp=0;
+addEventListener('pointermove',e=>{M.x=e.clientX/innerWidth*2-1;M.y=e.clientY/innerHeight*2-1;});
+const sc=()=>{const m=document.documentElement.scrollHeight-innerHeight;p=m>0?Math.min(1,scrollY/m):0;};addEventListener('scroll',sc,{passive:true});sc();
+function size(){R.setSize(innerWidth,innerHeight,false);C.aspect=innerWidth/innerHeight;C.updateProjectionMatrix();}addEventListener('resize',size);size();
+const amp=rm?.25:1;
+function frame(t){requestAnimationFrame(frame);
+ sp+=(p-sp)*(rm?1:.07);const wide=C.aspect>1.1;
+ sv+=((p-sp)*40-sv)*.1;const wx=Math.sin(sp*10)*1.8,wy=Math.sin(sp*6.5)*.8;C.fov=35+Math.min(14,Math.abs(sv)*40);C.updateProjectionMatrix();
+ C.position.set(M.x*.7+wx,-M.y*.4+wy,6-sp*86);C.lookAt(C.position.x*.2+Math.cos(sp*10)*1.2,wy*.3,C.position.z-10);C.rotation.z+=-sv*.8+Math.cos(sp*10)*.05;
+ hero.position.x=wide?2.4:0;hero.position.y=wide?.2:1.7;hero.scale.setScalar(wide?1.15:.85);
+ for(const g of kites){const u=g.userData;g.rotation.z=Math.sin(t*.0008+u.ph)*.16*amp;g.rotation.y=Math.sin(t*.0006+u.ph)*.5*amp+(g===hero?M.x*.6:0);if(g===hero)g.rotation.x=M.y*.3;
+  g.position.y=u.y+Math.sin(t*.0007+u.ph)*.3*amp;u.tl.children.forEach((m,j)=>m.position.x=Math.sin(t*.002+u.ph+j*.7)*(.04+j*.05)*amp);}
+ X(t);R.render(S,C);}
+requestAnimationFrame(frame);
+/* flythrough gates */
+let sv=0;const gates=[],gm=new THREE.MeshBasicMaterial({color:0xF5C400,transparent:true,opacity:.45});
+for(let i=0;i<6;i++){const r=new THREE.Mesh(new THREE.TorusGeometry(4.2,.03,16,256),gm);r.position.z=-10-i*15;S.add(r);gates.push(r);}
+/* shatter particles + momentum state per kite */
+const NP=420,SP=(()=>{const c=document.createElement('canvas');c.width=c.height=256;const g=c.getContext('2d'),r=g.createRadialGradient(128,128,0,128,128,128);r.addColorStop(0,'rgba(255,255,255,1)');r.addColorStop(.45,'rgba(255,255,255,.9)');r.addColorStop(1,'rgba(255,255,255,0)');g.fillStyle=r;g.fillRect(0,0,256,256);return new THREE.CanvasTexture(c);})();
+kites.forEach((g,gi)=>{const u=g.userData,a=new Float32Array(NP*3),d=new Float32Array(NP*3);
+ for(let i=0;i<NP;i++){const y=Math.random()*2.4-1.1,w=y>=.1?.9*(1.3-y)/1.2:.9*(y+1.1)/1.2,k=i*3,th=Math.random()*6.28,ph=Math.acos(Math.random()*2-1),r=1.5+Math.random()*2.5;a[k]=(Math.random()*2-1)*w;a[k+1]=y;d[k]=r*Math.sin(ph)*Math.cos(th);d[k+1]=r*Math.sin(ph)*Math.sin(th);d[k+2]=r*Math.cos(ph);}
+ const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.BufferAttribute(a.slice(),3));
+ const c1=new THREE.Color(KC[gi%5][0]),c2=new THREE.Color(KC[gi%5][1]),cc=new Float32Array(NP*3);for(let i=0;i<NP;i++){const c=Math.random()<.5?c1:c2;cc[i*3]=c.r;cc[i*3+1]=c.g;cc[i*3+2]=c.b;}geo.setAttribute('color',new THREE.BufferAttribute(cc,3));
+ const P=new THREE.Points(geo,new THREE.PointsMaterial({map:SP,vertexColors:true,size:.17,transparent:true,opacity:0,depthWrite:false}));P.visible=false;P.frustumCulled=false;g.add(P);
+ Object.assign(u,{P,a,d,dis:0,ft:0,lc:0,z:g.position.z,o:new THREE.Vector3(),v:new THREE.Vector3(),w:0,sp:0,wy:0,sy:0});});
+/* click momentum: fling on click, shatter on double-click */
+const L={g:null,t:0,x:0,y:0,h:0},rc=new THREE.Raycaster(),mv=new THREE.Vector2();
+function pick(e){mv.set(e.clientX/innerWidth*2-1,-(e.clientY/innerHeight)*2+1);rc.setFromCamera(mv,C);const h=rc.intersectObjects(kites.filter(k=>k.userData.dis<.5).map(k=>k.children[0]),false);return h.length?h[0]:null;}
+addEventListener('pointerdown',e=>{if(e.target.closest('a,button,input,dialog,label'))return;const h=pick(e),nw=performance.now();if(L.g&&nw-L.t<550&&Math.hypot(e.clientX-L.x,e.clientY-L.y)<170){L.g.userData.ft=nw+2600;L.t=0;return;}if(!h)return;const g=h.object.parent,u=g.userData,dx=h.point.x-g.position.x,dy=h.point.y-g.position.y,n=performance.now();
+ u.v.add(new THREE.Vector3(-dx*.05+(Math.random()-.5)*.03,-dy*.05+.03,-.08-Math.random()*.06));u.w+=(dx>0?-1:1)*.25;u.wy+=.3;
+ L.g=g;L.t=n;L.x=e.clientX;L.y=e.clientY;clearTimeout(L.h);L.h=setTimeout(()=>{u.ft=performance.now()+2600;},380);});
+addEventListener('pointerup',()=>clearTimeout(L.h));addEventListener('pointermove',e=>{if(Math.hypot(e.clientX-L.x,e.clientY-L.y)>30)clearTimeout(L.h);});
+/* liquid cursor */
+const lq=$('#lq'),lc=lq.getContext('2d'),bl=[];let lx=-99,ly=-99,tx2=-99,ty2=-99;
+function ls(){lq.width=innerWidth;lq.height=innerHeight;}ls();addEventListener('resize',ls);
+addEventListener('pointermove',e=>{if(lx<-90){lx=e.clientX;ly=e.clientY;}tx2=e.clientX;ty2=e.clientY;document.body.style.cursor=pick(e)?'grab':'';});
+function LQ(){if(rm)return;const dx=tx2-lx,dy=ty2-ly;lx+=dx*.2;ly+=dy*.2;if(lx>-90)bl.push({x:lx,y:ly,r:14+Math.min(Math.hypot(dx,dy)*.25,26)});if(bl.length>38)bl.shift();
+ lc.clearRect(0,0,lq.width,lq.height);lc.fillStyle='#fff';for(const b of bl){b.r*=.955;lc.beginPath();lc.arc(b.x,b.y,b.r,0,6.3);lc.fill();}}
+function X(t){const n=performance.now();hero.userData.y=C.aspect>1.1?.2:1.7;
+ gates.forEach((r,i)=>r.rotation.z=t*.0003*(i%2?1:-1));
+ for(const g of kites){const u=g.userData;
+  u.v.x-=u.o.x*.012;u.v.y-=u.o.y*.012;u.v.z-=u.o.z*.012;u.v.multiplyScalar(.965);u.o.add(u.v);
+  u.w-=u.sp*.02;u.w*=.94;u.sp+=u.w;u.wy-=u.sy*.02;u.wy*=.94;u.sy+=u.wy;
+  g.position.x=(g===hero?g.position.x:u.x)+u.o.x;g.position.y+=u.o.y;g.position.z=u.z+u.o.z;g.rotation.z+=u.sp;g.rotation.y+=u.sy;
+  const au=g===hero?Math.min(1,Math.max(0,(sp-.012)/.04)):0;const tg=Math.max(au,n<u.ft?1:0);u.dis+=(tg-u.dis)*(tg>u.dis?.13:.045);const d=u.dis,e=d*d*(3-2*d);
+  g.children[0].visible=d<.92;g.children[0].scale.setScalar(1-e*.5);u.tl.scale.setScalar(Math.max(.001,1-e));u.P.visible=d>.01;
+  if(u.P.visible){const pp=u.P.geometry.attributes.position.array,A=u.a,D=u.d;for(let i=0;i<NP;i++){const k=i*3;pp[k]=A[k]+D[k]*e+Math.sin(t*.002+i)*e*.35;pp[k+1]=A[k+1]+D[k+1]*e+Math.cos(t*.0017+i)*e*.35+e*.6;pp[k+2]=D[k+2]*e;}u.P.geometry.attributes.position.needsUpdate=true;u.P.material.opacity=Math.min(1,d*5);}}
+ LQ();sky.position.copy(C.position);sky.rotation.y=sp*.6;uT.value=t*.001;}
+/* procedural realistic sky: resolution-independent shader, night (moon, milky way, stars) or day in light mode */
+const uT={value:0},uDay={value:0};
+const sky=new THREE.Mesh(new THREE.SphereGeometry(60,48,32),new THREE.ShaderMaterial({side:THREE.BackSide,depthWrite:false,depthTest:false,fog:false,uniforms:{uT,uDay},
+vertexShader:'varying vec3 vP;void main(){vP=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+fragmentShader:`varying vec3 vP;uniform float uT,uDay;
+float h1(vec3 p){p=fract(p*.3183099+.1);p*=17.;return fract(p.x*p.y*p.z*(p.x+p.y+p.z));}
+vec3 h3(vec3 p){return vec3(h1(p),h1(p+3.1),h1(p+7.7));}
+float n3(vec3 x){vec3 i=floor(x),f=fract(x);f=f*f*(3.-2.*f);return mix(mix(mix(h1(i),h1(i+vec3(1,0,0)),f.x),mix(h1(i+vec3(0,1,0)),h1(i+vec3(1,1,0)),f.x),f.y),mix(mix(h1(i+vec3(0,0,1)),h1(i+vec3(1,0,1)),f.x),mix(h1(i+vec3(0,1,1)),h1(i+vec3(1,1,1)),f.x),f.y),f.z);}
+float fbm(vec3 p){float a=.5,s=0.;for(int i=0;i<5;i++){s+=a*n3(p);p*=2.03;a*=.5;}return s;}
+vec3 stars(vec3 d,float sc,float rad,float th,float mul){vec3 p=d*sc,c=floor(p);float h=h1(c);if(h<th)return vec3(0);vec3 o=h3(c+9.)*.6+.2;float r=length(fract(p)-o);float b=smoothstep(rad,0.,r)*(.4+.6*h1(c+4.));b*=.75+.25*sin(uT*3.+h*80.);vec3 t=mix(vec3(.7,.8,1.),vec3(1.,.85,.65),h3(c+2.).x);return t*b*mul;}
+void main(){vec3 d=normalize(vP);vec3 col;float y=clamp(d.y,0.,1.);
+if(uDay>.5){col=mix(vec3(.86,.92,1.),vec3(.35,.6,.98),pow(y,.5));vec3 sd=normalize(vec3(.5,.55,-.7));float ds=max(dot(d,sd),0.);col+=vec3(1.,.9,.6)*(pow(ds,600.)*2.+pow(ds,12.)*.18);
+float c=fbm(vec3(d.xz/(abs(d.y)+.25)*1.6,uT*.02));c=smoothstep(.45,.8,c)*smoothstep(-.05,.25,d.y);col=mix(col,vec3(1.),c*.85);}
+else{col=mix(vec3(.12,.09,.3),vec3(.012,.02,.07),pow(y,.45));col+=vec3(.35,.12,.3)*exp(-abs(d.y)*5.)*.35;
+vec3 n=normalize(vec3(.35,.75,.55));float b=dot(d,n),band=exp(-b*b*18.),dust=fbm(d*7.);float mw=band*(.35+.9*dust)*(1.-.55*smoothstep(.45,.65,fbm(d*14.+4.)));
+col+=mix(vec3(.5,.45,.9),vec3(1.,.8,.6),dust)*mw*.38;
+col+=stars(d,110.,.1,.82,1.2)+stars(d,260.,.16,.9,.8)*(1.+band*2.)+stars(d,520.,.22,.93,.6)*(.5+band*2.);
+vec3 md=normalize(vec3(.55,.32,-.75));float dm=dot(d,md);float disc=smoothstep(.99895,.9991,dm);vec3 mc=mix(vec3(.75,.75,.78),vec3(1.,.97,.9),fbm(d*160.));
+col=mix(col,mc*(.8+.4*fbm(d*55.)),disc);col+=vec3(.55,.6,.9)*(pow(max(dm,0.),700.)*.7+pow(max(dm,0.),40.)*.12);}
+gl_FragColor=vec4(col,1.);}`}));
+sky.renderOrder=-10;sky.frustumCulled=false;S.add(sky);
+const skyTheme=()=>{uDay.value=getComputedStyle(document.documentElement).getPropertyValue('--bg1').trim().toLowerCase()==='#f5f6fa'?1:0;};skyTheme();matchMedia('(prefers-color-scheme:light)').addEventListener('change',()=>setTimeout(skyTheme,60));
+</script></body></html>
